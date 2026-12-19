@@ -14,6 +14,8 @@ A static GitHub Pages site and Warden toolkit for Mothership adventures aboard t
 - `stowaway_story_console_v07.html` — The Stowaway
 - `gm-locations.html` — Location reference, linked from Voyage Manager
 
+- `personal_directives.html` — Warden-only table of 20 optional secret player objectives
+
 ## Supporting files
 - `voyage_cast.json` — Shared fictional character catalog and default voyage presets
 - `manifest_public.json` — Compatibility roster for direct manifest links without a voyage selection
