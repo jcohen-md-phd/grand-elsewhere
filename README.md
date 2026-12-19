@@ -1,22 +1,24 @@
-# The Grand Elsewhere — Passenger Website
+# The Grand Elsewhere
+A static GitHub Pages site and Warden toolkit for Mothership adventures aboard the Grand Elsewhere.
 
-A static, GitHub Pages–ready website for the Mothership one-shot.
-
-## Pages
+## Player website
 - `index.html` — Invitation / home
 - `visual-deck.html` — Ship experiences and gallery
-- `ship-map.html` — Interactive decks and searchable directory
-- `grand_elsewhere_player_manifest.html` — Passenger and crew manifest
+- `ship-map.html` — Interactive deck maps and searchable directory
+- `grand_elsewhere_player_manifest.html` — Standalone passenger manifest; share a voyage-specific link from Voyage Manager. Not part of general player navigation.
 
-## Publish to GitHub Pages
-1. Create a **public** GitHub repository, such as `grand-elsewhere`.
-2. Upload all files from this ZIP **into the repository root**, not inside an extra folder.
-3. Go to **Settings → Pages**, select **Deploy from a branch**, branch `main`, folder `/ (root)` and Save.
-4. Your site should become available at `https://YOUR-USERNAME.github.io/grand-elsewhere/`. It may take a few minutes.
+## Warden
+- `gm-dash.html` — Main dashboard
+- `warden_voyage_manager.html` — Master roster, NPC Console, and shareable voyage links
+- `shrimp_story_console.html` — The Infinite Shrimp Incident
+- `stowaway_story_console_v07.html` — The Stowaway
+- `gm-locations.html` — Location reference, linked from Voyage Manager
 
-## Notes
-- No backend or accounts are required.
-- Images are embedded into the two gallery/manifest HTML pages. This keeps deployment simple.
-- The navigation and styling are shared through `site.css` and `site.js`.
-- The original Mothership character creator is intentionally excluded; share printable character sheets separately.
-- External Google Fonts may require an internet connection; system fallback fonts are included.
+## Supporting files
+- `voyage_cast.json` — Shared fictional character catalog and default voyage presets
+- `manifest_public.json` — Compatibility roster for direct manifest links without a voyage selection
+- `site.css`, `site.js` — Shared guest-site styling and behavior
+- `old_files/` — Archived earlier pages and superseded standalone NPC tools; see the archive README.
+
+## Use and deployment
+GitHub Pages serves the root of the `main` branch. No external database or token is needed for sharing voyage links. Warden notes and tracking state are local to the browser; export backups before moving devices. Warden pages and the fictional master catalog are publicly accessible to anyone who knows the URL, although they are not linked from the guest navigation.
